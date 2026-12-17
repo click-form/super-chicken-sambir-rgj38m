@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакти — Super Chicken</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="sx-header"><div class="sx-bar"><a class="sx-brand" href="index.html">Super Chicken</a><nav class="sx-nav" aria-label="Навігація"><a href="index.html" data-i18n="nav_home">Головна</a><a href="about.html" data-i18n="nav_about">Про нас</a><a href="services.html" data-i18n="nav_menu">Меню</a><a href="contacts.html" class="active" aria-current="page" data-i18n="nav_contacts">Контакти</a><a class="sx-book" href="booking.html" data-booking-i18n="0">Забронювати столик</a></nav><div class="sx-tools"><div class="lang-switch"><button class="lang-current" type="button" aria-haspopup="true" aria-expanded="false">UA</button><div class="lang-options" hidden><button type="button" data-lang="uk">Українська</button><button type="button" data-lang="ru">Русский</button><button type="button" data-lang="en">English</button></div></div><button class="sx-burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="sx-mobile"><span></span><span></span><span></span></button></div></div><div class="sx-mobile" id="sx-mobile" hidden><nav aria-label="Мобільна навігація"><a href="index.html" data-i18n="nav_home">Головна</a><a href="about.html" data-i18n="nav_about">Про нас</a><a href="services.html" data-i18n="nav_menu">Меню</a><a href="contacts.html" class="active" aria-current="page" data-i18n="nav_contacts">Контакти</a><a class="sx-book" href="booking.html" data-booking-i18n="0">Забронювати столик</a></nav></div></header>
+
+  <main class="site-main">
+    <div class="container narrow">
+      <header class="page-header">
+        <h1 data-i18n="contacts_page_title">Контакти та графік</h1>
+        <p class="lead" data-i18n="contacts_page_lead">Зв'яжіться з нами або завітайте до закладу у Самборі.</p>
+      </header>
+
+      <div class="contacts-grid-layout">
+        <div class="contact-info-block">
+          <h3 data-i18n="address_heading">Адреса</h3>
+          <p>вулиця Василя Стуса, 8, Самбір, Львівська область, Україна, 81400</p>
+          
+          <h3 data-i18n="phone_heading">Телефон</h3>
+          <p><a href="tel:+380977818775">+380 97 781 8775</a></p>
+
+          <h3 data-i18n="map_heading">Карта</h3>
+          <p><a href="https://www.google.com/maps/search/?api=1&query=Super%20Chicken&query_place_id=ChIJgXKJ8LylO0cRUcAwYGTJ9fE" target="_blank" rel="noopener" class="btn btn-primary" data-i18n="btn_route">Прокласти маршрут на Google Maps</a></p>
+        </div>
+
+        <div class="hours-table-block">
+          <h3 data-i18n="hours_heading">Графік роботи</h3>
+          <table class="hours-table">
+            <tr>
+              <td data-i18n="day_mon">Понеділок</td>
+              <td>09:00 – 20:00</td>
+            </tr>
+            <tr>
+              <td data-i18n="day_tue">Вівторок</td>
+              <td>09:00 – 20:00</td>
+            </tr>
+            <tr>
+              <td data-i18n="day_wed">Середа</td>
+              <td>09:00 – 20:00</td>
+            </tr>
+            <tr>
+              <td data-i18n="day_thu">Четвер</td>
+              <td>09:00 – 20:00</td>
+            </tr>
+            <tr>
+              <td data-i18n="day_fri">П'ятниця</td>
+              <td>09:00 – 20:00</td>
+            </tr>
+            <tr>
+              <td data-i18n="day_sat">Субота</td>
+              <td>09:00 – 20:00</td>
+            </tr>
+            <tr>
+              <td data-i18n="day_sun">Неділя</td>
+              <td data-i18n="closed">Зачинено</td>
+            </tr>
+          </table>
+          <p class="hours-note" data-i18n="hours_note">Рекомендуємо перевіряти актуальний графік перед візитом через офіційну сторінку Google Maps.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Super Chicken, вулиця Василя Стуса, 8, Самбір, 81400</p>
+      <p>&copy; 2025 Super Chicken. Всі права захищено.</p>
+    </div>
+  </footer>
+
+  <script src="assets/script.js"></script>
+  <script src="assets/ui.js"></script>
+</body>
+</html>
